@@ -1,0 +1,269 @@
+/* General Styles */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: 'Poppins', sans-serif;
+
+}
+
+body {
+
+  color: #fff;
+
+  background: linear-gradient(135deg, #1f1c2c, #928DAB);
+
+  scroll-behavior: smooth;
+
+}
+
+/* Navigation */
+
+header {
+
+  background: rgba(0,0,0,0.6);
+
+  padding: 15px 30px;
+
+  position: fixed;
+
+  width: 100%;
+
+  top: 0;
+
+  z-index: 100;
+
+}
+
+nav {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+nav .logo {
+
+  font-size: 22px;
+
+  font-weight: bold;
+
+  color: #ffcc00;
+
+}
+
+nav ul {
+
+  display: flex;
+
+  list-style: none;
+
+}
+
+nav ul li {
+
+  margin-left: 20px;
+
+}
+
+nav ul li a {
+
+  text-decoration: none;
+
+  color: #fff;
+
+  transition: 0.3s;
+
+}
+
+nav ul li a:hover {
+
+  color: #ffcc00;
+
+}
+
+/* Hero Section */
+
+.hero {
+
+  height: 100vh;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  text-align: center;
+
+  background: linear-gradient(120deg, #ff7e5f, #feb47b);
+
+  animation: fadeIn 2s ease-in-out;
+
+}
+
+.hero h2 {
+
+  font-size: 40px;
+
+  margin-bottom: 10px;
+
+}
+
+.highlight {
+
+  color: #ffcc00;
+
+}
+
+.hero button {
+
+  margin-top: 20px;
+
+  padding: 10px 20px;
+
+  border: none;
+
+  background: #ffcc00;
+
+  color: #333;
+
+  font-size: 16px;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+  transition: transform 0.3s;
+
+}
+
+.hero button:hover {
+
+  transform: scale(1.1);
+
+}
+
+/* Section Styling */
+
+section {
+
+  padding: 80px 20px;
+
+  text-align: center;
+
+}
+
+#projects .project-container {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+
+}
+
+.project-card {
+
+  background: rgba(255, 255, 255, 0.1);
+
+  padding: 20px;
+
+  border-radius: 15px;
+
+  width: 250px;
+
+  transition: transform 0.3s ease-in-out;
+
+}
+
+.project-card:hover {
+
+  transform: translateY(-10px);
+
+  background: rgba(255, 255, 255, 0.2);
+
+}
+
+/* Contact Form */
+
+form {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+
+  max-width: 400px;
+
+  margin: auto;
+
+}
+
+form input, form textarea {
+
+  padding: 10px;
+
+  border: none;
+
+  border-radius: 8px;
+
+}
+
+form button {
+
+  padding: 10px;
+
+  background: #ffcc00;
+
+  border: none;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+}
+
+form button:hover {
+
+  background: #ffaa00;
+
+}
+
+/* Footer */
+
+footer {
+
+  text-align: center;
+
+  padding: 15px;
+
+  background: rgba(0,0,0,0.7);
+
+}
+
+/* Animations */
+
+@keyframes fadeIn {
+
+  from { opacity: 0; }
+
+  to { opacity: 1; }
+
+}
